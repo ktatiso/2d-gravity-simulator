@@ -8,6 +8,34 @@
 </head>
 <body>
   <canvas id="simCanvas"></canvas>
+
+  <div class="controls">
+    <h1>2D Gravity Simulator</h1>
+
+    <div class="btn-row">
+      <button id="pauseBtn">Pause</button>
+      <button id="resetBtn">Reset</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+
+    <label class="slider-label">
+      <span>Gravity (G): <strong id="gravityVal">0.5</strong></span>
+      <input type="range" id="gravitySlider" min="0.1" max="2.0" step="0.1" value="0.5" />
+    </label>
+
+    <label class="slider-label">
+      <span>Launch Mass: <strong id="massVal">20</strong></span>
+      <input type="range" id="massSlider" min="5" max="300" step="5" value="20" />
+    </label>
+
+    <div class="toggles">
+      <label><input type="checkbox" id="trailsToggle" checked /> Show Trails</label>
+      <label><input type="checkbox" id="pinSunToggle" checked /> Pin Sun</label>
+    </div>
+
+    <div class="stats">Bodies: <strong id="bodyCount">4</strong></div>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
